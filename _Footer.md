@@ -1,1 +1,1 @@
-[Starship Tutor Home]()
+[Starship Tutor Home](https://github.com/crubble/StarshipTutor/wiki)
